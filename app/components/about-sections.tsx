@@ -11,14 +11,13 @@ export default function AboutSections() {
       <section className="about-intro-section" id="about">
 
         <div className="section-heading">
-          <span className="section-label">OUR MISSION</span>
+          <span className="section-label"></span>
           <h2>
             A Life Offered Through
-            <span> the Immaculate Heart</span>
+             the Immaculate Heart
           </h2>
           <p>
-            Love, prayer, sacrifice and reparation for the glory of God
-            and the salvation of souls.
+          
           </p>
         </div>
 
@@ -33,9 +32,7 @@ export default function AboutSections() {
 
           <div className="charism-glass" id="charism">
 
-            <div className="about-icon">
-              <Heart size={30} />
-            </div>
+          
 
             <h3>Our Charism</h3>
 
@@ -78,15 +75,15 @@ export default function AboutSections() {
       <section className="history-section" id="history">
 
         <div className="section-heading">
-          <span className="section-label">OUR JOURNEY</span>
+          <span className="section-label"></span>
 
           <h2>
             Our Foundation
-            <span> and History</span>
+            and History
           </h2>
 
           <p>
-            A journey of Divine Providence, prayer and faithful dedication.
+            
           </p>
         </div>
 
@@ -112,7 +109,7 @@ export default function AboutSections() {
 
             <div className="timeline-item">
 
-              <span className="timeline-year">2000</span>
+            
 
               <h3>Our Beginnings</h3>
 
@@ -178,7 +175,7 @@ export default function AboutSections() {
 
             <div className="timeline-item">
 
-              <span className="timeline-year">2013</span>
+              
 
               <h3>Ecclesiastical Recognition</h3>
 
@@ -219,7 +216,7 @@ export default function AboutSections() {
           <div className="history-image">
 
             <img
-              src="/images/recognition.png"
+              src="/images/HISTORY.png"
               alt="Ecclesiastical Recognition"
             />
 
@@ -256,9 +253,9 @@ export default function AboutSections() {
 
             <div className="timeline-item">
 
-              <span className="timeline-year">2022</span>
+            
 
-              <h3>Religious Institute</h3>
+              
 
               <p>
                 In July 2022, our Institute received canonical
@@ -293,21 +290,17 @@ export default function AboutSections() {
       </section>
 
 
-      {/* THREE SHEPHERDS */}
+      {/* THREE SHEPHERDS 
       <section className="shepherd-section" id="shepherds">
 
         <div className="section-heading">
-          <span className="section-label">THE EXAMPLE OF FATIMA</span>
-
+         
           <h2>
             The Three
             <span> Shepherd Children</span>
           </h2>
 
-          <p>
-            Following the words and example of the children of Fatima,
-            we seek to become souls of prayer and sacrifice.
-          </p>
+          
         </div>
 
         <div className="shepherd-layout">
@@ -321,9 +314,7 @@ export default function AboutSections() {
 
           <div className="shepherd-glass">
 
-            <div className="about-icon">
-              <Sparkles size={30} />
-            </div>
+          
 
             <h3>Souls of Prayer and Sacrifice</h3>
 
@@ -339,194 +330,125 @@ export default function AboutSections() {
 
         </div>
 
-      </section>
+      </section>*/}
 
 
-      {/* PRAYER */}
-      <section className="life-section" id="prayer">
-
-        <div className="life-layout">
-
-          <div className="life-image">
-            <img
-              src="/images/prayer.png"
-              alt="Sisters in prayer"
-            />
-          </div>
-
-          <div className="life-content">
-
-            <span className="section-label">OUR DAILY LIFE</span>
-
-            <h2>
-              Our Life
-              <span> of Prayer</span>
-            </h2>
-
-            <blockquote>
-              “No greater glory can be given to God than the
-              celebration of this sacrifice, wherein God Himself
-              is the Victim.”
-              <small>— Dom Prosper Guéranger</small>
-            </blockquote>
-
-            <p>
-              Prayer is the principal apostolate of our religious
-              life. The Holy Sacrifice of the Mass holds the
-              central place in our spiritual life and is the
-              focal point of each day. United with Our Lord's
-              Sacrifice upon the altar, we seek to make our
-              entire religious life a continual act of reparation.
-            </p>
-
-            <h3>The Divine Office</h3>
-
-            <p>
-              Our community builds each day around the sacred
-              hours of the Divine Office, prayed together.
-              Throughout the day, we gather eight times for
-              prayer: Matins, Lauds, Prime, Terce, Sext,
-              None, Vespers and Compline.
-            </p>
-
-            <p>
-              Through the Psalms, hymns and canticles, we unite
-              our voices with the universal Church, offering
-              adoration, thanksgiving and praise to the Eternal
-              Father through Jesus Christ.
-            </p>
-
-            <p>
-              Following the traditional arrangement of the
-              Divine Office, we pray the entire Psalter of
-              150 Psalms throughout the week. We sing the
-              Psalms antiphonally, with the two sides of the
-              choir alternating in praise of God, imitating
-              the heavenly choirs in their unceasing worship.
-            </p>
-
-            <p>
-              Each day, we devote an hour to meditation,
-              seeking to deepen our union with God and
-              to grow in the spirit of prayer and reparation.
-            </p>
-
-            <p>
-              In a particular spirit of reparation for our
-              own offences and for the sins of mankind
-              against the Most Sacred Hearts of Our Divine
-              Lord and His Holy Mother, we observe the
-              First Friday devotions in honour of the
-              Sacred Heart of Jesus, including a Midnight
-              Reparatory Holy Hour, and the First Saturday
-              devotions in honour of the Immaculate Heart
-              of Mary.
-            </p>
-
-          </div>
-
-        </div>
-
-      </section>
+      
 
 
-      {/* PENANCE */}
-      <section className="life-section reverse-life" id="penance">
+      
+{/* PENANCE */}
+<section className="life-section reverse-life" id="penance">
 
-        <div className="life-layout">
+  <div className="life-layout">
 
-          <div className="life-image">
-            <img
-              src="/images/penance.png"
-              alt="Life of penance and reparation"
-            />
-          </div>
+    {/* LEFT COLUMN - IMAGE + REPARATION POINTS */}
+    <div className="life-left-column">
 
-          <div className="life-content">
+      <div className="life-image">
+        <img
+          src="/images/PENANCE.png"
+          alt="Life of penance and reparation"
+        />
+      </div>
 
-            <span className="section-label">A LIFE OF SACRIFICE</span>
+      {/* REPARATION POINTS BELOW IMAGE */}
+      <div className="reparation-points-section">
 
-            <h2>
-              Life of Penance
-              <span> and Reparation</span>
-            </h2>
+        <h3>In Reparation For</h3>
 
-            <blockquote>
-              “Are you willing to offer yourselves to God and bear
-              all the sufferings He wills to send you, as an act
-              of reparation for the sins by which He is offended,
-              and of supplication for the conversion of sinners?”
-              <small>— Our Lady of Fatima</small>
-            </blockquote>
+        <ol className="reparation-list">
 
-            <p>
-              Through penance, we seek to make our hearts a
-              dwelling place for God, offering ourselves
-              entirely to Him. In this spirit of self-oblation,
-              we embrace our vocation as spouses of Our Lord
-              Jesus Christ, consecrating our lives to Him
-              in love and becoming spiritual mothers of souls
-              through prayer and penance.
-            </p>
+          <li>Blasphemies against Her Immaculate Conception.</li>
 
-            <p>
-              Our consecrated life of poverty, chastity
-              and obedience, which we freely embrace,
-              is itself a form of penance. Our community,
-              in a particular way, lives out the charism
-              of penance through fasting on all Saturdays
-              and on the days of fast prescribed by the Church.
-            </p>
+          <li>Blasphemies against Her Perpetual Virginity.</li>
 
-            <p>
-              We offer these sacrifices in reparation for
-              sins committed against the Sacred Heart
-              of Jesus and the Immaculate Heart of Mary.
-            </p>
+          <li>Blasphemies against Her Divine Maternity.</li>
 
-            <h3>In Reparation For</h3>
+          <li>
+            Those who publicly seek to implant in the hearts
+            of children indifference, contempt and even
+            hatred towards the Immaculate Mother.
+          </li>
 
-            <ol className="reparation-list">
+          <li>
+            Those who insult Her directly in Her sacred images.
+          </li>
 
-              <li>Blasphemies against Her Immaculate Conception.</li>
+          <li>
+            Priests and religious who abandon their vocation.
+          </li>
 
-              <li>Blasphemies against Her Perpetual Virginity.</li>
+          <li>
+            Priests and religious who live in mortal sin.
+          </li>
 
-              <li>Blasphemies against Her Divine Maternity.</li>
+          <li>
+            Priests and religious who lose their faith
+            and become enemies of the Church.
+          </li>
 
-              <li>
-                Those who publicly seek to implant in the hearts
-                of children indifference, contempt and even
-                hatred towards the Immaculate Mother.
-              </li>
+        </ol>
 
-              <li>
-                Those who insult Her directly in Her sacred images.
-              </li>
+      </div>
 
-              <li>Priests and religious who abandon their vocation.</li>
+    </div>
 
-              <li>Priests and religious who live in mortal sin.</li>
+    {/* RIGHT COLUMN - CONTENT */}
+    <div className="life-content">
 
-              <li>
-                Priests and religious who lose their faith
-                and become enemies of the Church.
-              </li>
+      <h2>
+        Life of Penance
+        <span> and Reparation</span>
+      </h2>
 
-            </ol>
+      <blockquote>
+        “Are you willing to offer yourselves to God and bear
+        all the sufferings He wills to send you, as an act
+        of reparation for the sins by which He is offended,
+        and of supplication for the conversion of sinners?”
 
-            <p>
-              Following the words of St. Paul, we seek to
-              “offer our bodies as a living sacrifice”
-              (Romans 12:1), in union with Christ,
-              our Saviour.
-            </p>
+        <small>— Our Lady of Fatima</small>
+      </blockquote>
 
-          </div>
+      <p>
+        Through penance, we seek to make our hearts a
+        dwelling place for God, offering ourselves
+        entirely to Him. In this spirit of self-oblation,
+        we embrace our vocation as spouses of Our Lord
+        Jesus Christ, consecrating our lives to Him
+        in love and becoming spiritual mothers of souls
+        through prayer and penance.
+      </p>
 
-        </div>
+      <p>
+        Our consecrated life of poverty, chastity
+        and obedience, which we freely embrace,
+        is itself a form of penance. Our community,
+        in a particular way, lives out the charism
+        of penance through fasting on all Saturdays
+        and on the days of fast prescribed by the Church.
+      </p>
 
-      </section>
+      <p>
+        We offer these sacrifices in reparation for
+        sins committed against the Sacred Heart
+        of Jesus and the Immaculate Heart of Mary.
+      </p>
+
+      <p>
+        Following the words of St. Paul, we seek to
+        “offer our bodies as a living sacrifice”
+        (Romans 12:1), in union with Christ,
+        our Saviour.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
 
 
       {/* MANUAL WORK */}
@@ -536,14 +458,14 @@ export default function AboutSections() {
 
           <div className="life-image">
             <img
-              src="/images/manual-work.png"
+              src="/images/HOLY FAMILY.png"
               alt="Sisters engaged in manual work"
             />
           </div>
 
           <div className="life-content">
 
-            <span className="section-label">WORK OFFERED TO GOD</span>
+            <span className="section-label"></span>
 
             <h2>
               Manual
@@ -599,45 +521,59 @@ export default function AboutSections() {
 
         </div>
 
-      </section>
+      
 
 
-      {/* TWIN HEARTS */}
-      <section className="twin-heart-section" id="twin-heart">
+{/* MANUAL WORK AUTO SCROLL GALLERY */}
 
-        <div className="twin-heart-image">
-          <img
-            src="/images/twin-hearts.png"
-            alt="Sacred Heart of Jesus and Immaculate Heart of Mary"
-          />
+{/* <section className="manual-work-gallery">
+
+  <div className="manual-gallery-heading">
+    <span>OUR DAILY LIFE</span>
+    <h2>Our Work with <span>Love</span></h2>
+  </div> */}
+
+  <div className="manual-gallery-slider">
+
+    <div className="manual-gallery-track">
+
+      {[
+        "/images/manual-work.png",
+        "/images/manual-work1.png",
+        "/images/manualwork2.png",
+        "/images/manualwork3.png",
+        "/images/manualwork4.png",
+        "/images/manualwork5.png",
+        "/images/manualwork6.png",
+        "/images/manualwork7.png",
+        "/images/manualwork8.png",
+      ].concat([
+        "/images/manual-work.png",
+        "/images/manual-work1.png",
+        "/images/manualwork2.png",
+        "/images/manualwork3.png",
+        "/images/manualwork4.png",
+        "/images/manualwork5.png",
+        "/images/manualwork6.png",
+        "/images/manualwork7.png",
+        "/images/manualwork8.png",
+      ]).map((image, index) => (
+
+        <div className="manual-gallery-item" key={index}>
+          <img src={image} alt={`Manual work ${index % 9 + 1}`} />
         </div>
 
-        <div className="twin-heart-content">
+      ))}
 
-          <span className="section-label">
-            OUR SPIRITUAL DEVOTION
-          </span>
+    </div>
 
-          <h2>
-            The Two Hearts
-            <span> of Love</span>
-          </h2>
+  </div>
 
-          <p>
-            Our lives are offered in love and reparation
-            to the Most Sacred Heart of Jesus and the
-            Immaculate Heart of Mary.
-          </p>
+</section>
 
-          <p>
-            Through prayer, sacrifice and our daily
-            offerings, we desire to console their Hearts
-            and bring souls closer to God.
-          </p>
 
-        </div>
 
-      </section>
+     
 
 
       {/* VOCATION */}
@@ -651,10 +587,6 @@ export default function AboutSections() {
         </div>
 
         <div className="vocation-content">
-
-          <span className="section-label">
-            COME AND SEE
-          </span>
 
           <h2>
             A Call to
@@ -679,12 +611,6 @@ export default function AboutSections() {
             may be your vocation is to “Come and See.”
           </p>
 
-          <p className="vocation-highlight">
-            Come let us remove the thorns from the
-            Immaculate Heart of Mary through our lives
-            of prayer and sacrifice.
-          </p>
-
           <h3>Eligibility</h3>
 
           <ul className="eligibility-list">
@@ -703,8 +629,8 @@ export default function AboutSections() {
             address provided on our Contact Us page.
           </p>
 
-          <a href="#contact" className="vocation-button">
-            Contact Our Institute
+          <a href="/contact" className="vocation-button">
+            Contact Us
           </a>
 
         </div>

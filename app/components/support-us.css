@@ -1,0 +1,408 @@
+/* ================================
+   SUPPORT US - PAYMENT SECTIONS
+================================ */
+
+.support-giving-section {
+  padding: 80px 7% 95px;
+  background: linear-gradient(180deg, #fff8ed 0%, #f9eedc 100%);
+  border-top: 1px solid rgba(192, 146, 66, 0.24);
+}
+
+.support-giving-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.support-giving-intro {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 48px;
+}
+
+.support-giving-eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #b58a43;
+  margin-bottom: 12px;
+}
+
+.support-giving-heading {
+  font-family: "Playfair Display", serif;
+  font-size: 38px;
+  line-height: 1.25;
+  color: #193758;
+  margin-bottom: 14px;
+}
+
+.support-giving-subtitle {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #566277;
+}
+
+.support-giving-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 34px;
+  align-items: stretch;
+}
+
+.support-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 26px;
+  overflow: hidden;
+  background: #fffdf8;
+  border: 1px solid rgba(192, 146, 66, 0.28);
+  box-shadow: 0 20px 50px rgba(16, 39, 68, 0.09);
+}
+
+.support-card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 26px 32px;
+  background: linear-gradient(135deg, #132d4b, #193758 60%, #102744);
+  border-bottom: 2px solid rgba(192, 146, 66, 0.48);
+  color: #fff8ed;
+}
+
+.support-card-icon {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: rgba(243, 209, 139, 0.14);
+  border: 1px solid rgba(243, 209, 139, 0.34);
+  color: #f3d18b;
+}
+
+.support-card-eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #e8c27c;
+  margin-bottom: 4px;
+}
+
+.support-card-header .support-card-title {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.4px;
+  color: #fff8ed;
+}
+
+.support-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+}
+
+/* QR CODE CARD */
+
+.support-qr-stage {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.support-qr-frame {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid rgba(25, 55, 88, 0.14);
+  box-shadow: 0 12px 30px rgba(16, 39, 68, 0.08);
+}
+
+.support-qr-image {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.support-upi-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 20px;
+  border-radius: 16px;
+  background: #fff7e9;
+  border: 1px solid rgba(192, 146, 66, 0.35);
+}
+
+.support-upi-text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #193758;
+  word-break: break-word;
+}
+
+.support-upi-text strong {
+  font-weight: 700;
+  color: #102744;
+  margin-right: 6px;
+}
+
+.support-upi-value {
+  font-weight: 600;
+  color: #193758;
+}
+
+/* BANK DETAILS CARD */
+
+.support-bank-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.support-bank-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 18px;
+  border-radius: 15px;
+  background: #fff7e9;
+  border: 1px solid rgba(192, 146, 66, 0.28);
+}
+
+.support-bank-meta {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.support-bank-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #9a702d;
+}
+
+.support-bank-value {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #102744;
+  word-break: break-word;
+}
+
+.support-bank-value.is-tabular {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.4px;
+}
+
+/* COPY BUTTONS */
+
+.support-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  flex-shrink: 0;
+  padding: 9px 15px;
+  border-radius: 10px;
+  border: 1px solid #193758;
+  background: #193758;
+  color: #fff8ed;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.support-copy-btn:hover {
+  background: #102744;
+  border-color: #102744;
+}
+
+.support-copy-btn:active {
+  transform: scale(0.98);
+}
+
+.support-copy-btn:focus-visible,
+.support-copy-all-btn:focus-visible {
+  outline: 2px solid #c09242;
+  outline-offset: 2px;
+}
+
+.support-copy-btn.is-copied {
+  background: #c09242;
+  border-color: #c09242;
+  color: #102744;
+}
+
+.support-copy-btn.is-subtle {
+  background: #fffdf8;
+  border-color: rgba(25, 55, 88, 0.28);
+  color: #193758;
+}
+
+.support-copy-btn.is-subtle:hover {
+  background: #193758;
+  border-color: #193758;
+  color: #fff8ed;
+}
+
+.support-copy-btn.is-subtle.is-copied {
+  background: #193758;
+  border-color: #193758;
+  color: #f3d18b;
+}
+
+.support-copy-all-btn {
+  width: 100%;
+  min-height: 48px;
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #193758;
+  color: #fff8ed;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.support-copy-all-btn:hover {
+  background: #102744;
+}
+
+.support-copy-all-btn:active {
+  transform: scale(0.99);
+}
+
+.support-copy-all-btn.is-copied {
+  background: #c09242;
+  color: #102744;
+}
+
+.support-card-note {
+  margin-top: 18px;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #566277;
+  text-align: center;
+}
+
+.support-qr-card .support-card-note {
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+.support-sr-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 960px) {
+  .support-giving-grid {
+    grid-template-columns: 1fr;
+    max-width: 620px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .support-giving-section {
+    padding: 55px 5% 70px;
+  }
+
+  .support-giving-intro {
+    margin-bottom: 34px;
+  }
+
+  .support-giving-heading {
+    font-size: 30px;
+  }
+
+  .support-card-header {
+    padding: 22px;
+  }
+
+  .support-card-header .support-card-title {
+    font-size: 20px;
+  }
+
+  .support-card-body {
+    padding: 22px;
+  }
+
+  .support-upi-box {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .support-upi-box .support-copy-btn {
+    width: 100%;
+  }
+
+  .support-bank-item {
+    padding: 13px 14px;
+  }
+
+  .support-bank-value {
+    font-size: 15.5px;
+  }
+}
+
+@media (max-width: 420px) {
+  .support-qr-frame {
+    padding: 12px;
+  }
+
+  .support-qr-image {
+    max-width: 245px;
+  }
+
+  .support-bank-item {
+    padding: 12px 14px;
+    gap: 12px;
+  }
+
+  .support-bank-item .support-copy-btn {
+    padding: 8px 12px;
+  }
+}

@@ -7,9 +7,6 @@ import {
   Menu,
   X,
   ChevronDown,
-  Heart,
-  Mail,
-  House,
 } from "lucide-react";
 
 export default function Navbar() {
@@ -31,7 +28,7 @@ export default function Navbar() {
 
           <div className="brand-text">
             <h2>REPARATION SISTERS</h2>
-            <p>OF THE IMMACULATE HEART OF MARY</p>
+            <h3>OF THE IMMACULATE HEART OF MARY</h3>
           </div>
         </Link>
 
@@ -48,8 +45,11 @@ export default function Navbar() {
         <div className={`nav-links ${menuOpen ? "nav-active" : ""}`}>
 
           {/* HOME */}
-          <Link href="/" className="nav-link" onClick={closeMenu}>
-            <House size={18} />
+          <Link
+            href="/"
+            className="nav-link"
+            onClick={closeMenu}
+          >
             <span>Home</span>
           </Link>
 
@@ -62,6 +62,7 @@ export default function Navbar() {
               type="button"
             >
               <span>About Us</span>
+
               <ChevronDown
                 size={16}
                 className={aboutOpen ? "rotate-icon" : ""}
@@ -73,50 +74,50 @@ export default function Navbar() {
                 aboutOpen ? "dropdown-active" : ""
               }`}
             >
-              <Link href="/#charism" onClick={closeMenu}>
+
+              <Link href="/about#charism" onClick={closeMenu}>
                 Our Charism
               </Link>
 
-              <Link href="/#history" onClick={closeMenu}>
+              <Link href="/about#history" onClick={closeMenu}>
                 History
               </Link>
 
-              <Link href="/#shepherds" onClick={closeMenu}>
-                Three Shepherds
-              </Link>
-
-              <Link href="/#prayer" onClick={closeMenu}>
+              <Link href="/about#prayer" onClick={closeMenu}>
                 Prayer
               </Link>
 
-              <Link href="/#penance" onClick={closeMenu}>
+              <Link href="/about#penance" onClick={closeMenu}>
                 Life of Penance
               </Link>
 
-              <Link href="/#work" onClick={closeMenu}>
+              <Link href="/about#work" onClick={closeMenu}>
                 Manual Work
               </Link>
 
-              <Link href="/#twin-heart" onClick={closeMenu}>
-                Twin Hearts
-              </Link>
-
-              <Link href="/#vocation" onClick={closeMenu}>
+              <Link href="/about#vocation" onClick={closeMenu}>
                 Vocation
               </Link>
+
             </div>
 
           </div>
 
           {/* SUPPORT */}
-          <Link href="/support" className="nav-link" onClick={closeMenu}>
-            <Heart size={19} />
+          <Link
+            href="/support"
+            className="nav-link"
+            onClick={closeMenu}
+          >
             <span>Support Us</span>
           </Link>
 
           {/* CONTACT */}
-          <Link href="/contact" className="nav-link" onClick={closeMenu}>
-            <Mail size={19} />
+          <Link
+            href="/contact"
+            className="nav-link"
+            onClick={closeMenu}
+          >
             <span>Contact Us</span>
           </Link>
 
