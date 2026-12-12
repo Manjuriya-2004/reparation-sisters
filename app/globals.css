@@ -2208,7 +2208,7 @@ img {
 /* SUPPORT US SECTION */
 
 .support-us-section {
-  padding: 90px 7%;
+  padding: 130px 7% 90px;
 
   background:
     linear-gradient(
@@ -2385,7 +2385,7 @@ img {
 @media (max-width: 700px) {
 
   .support-us-section {
-    padding: 60px 5%;
+    padding: 100px 5% 60px;
   }
 
   .support-us-layout {

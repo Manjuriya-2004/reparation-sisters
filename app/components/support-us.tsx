@@ -96,7 +96,7 @@ export default function SupportUs() {
         <div className="support-us-layout">
           {/* LEFT IMAGE */}
           <div className="support-us-image">
-            <img src="/images/supportus.png" alt="Saint Joseph" />
+            <img src="/images/angel.png" alt="Saint Joseph" />
           </div>
 
           {/* RIGHT CONTENT */}
