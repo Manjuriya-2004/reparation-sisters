@@ -245,7 +245,7 @@ export default function ContactUs() {
     <section className="contact-us-section" id="contact">
 
       <div className="contact-us-heading">
-        <span className="contact-us-label">GET IN TOUCH</span>
+        {/* <span className="contact-us-label">GET IN TOUCH</span> */}
 
         <h1>
           Contact <span>Us</span>
@@ -322,18 +322,7 @@ export default function ContactUs() {
             </div>
           </div>
 
-          {/* WHATSAPP INFORMATION */}
-          <div className="contact-detail">
-            <div className="contact-detail-icon">
-              <MessageCircle size={24} />
-            </div>
-
-            <div className="contact-detail-content">
-              <h3>WhatsApp</h3>
-              <p>+91 9698124004</p>
-            </div>
-          </div>
-
+          
         </div>
 
         {/* RIGHT CONTACT FORM */}

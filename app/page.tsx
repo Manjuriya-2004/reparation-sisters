@@ -1,4 +1,4 @@
-
+import Link from "next/link";
 import Navbar from "./components/navbar";
 import { ArrowRight } from "lucide-react";
 
@@ -13,105 +13,14 @@ export default function Home() {
       <Navbar />
 
       {/* HERO SECTION */}
-      <section className="hero-section redesigned-hero">
-
-        <div className="redesigned-hero-overlay"></div>
-
-        {/* RIGHT SIDE CONTENT BOX */}
-        <div className="redesigned-hero-container">
-
-          <div className="redesigned-hero-content">
-
-            {/* <div className="redesigned-hero-symbol">
-              <span></span>
-              <span></span>
-            </div> */}
-
-            {/* <p className="redesigned-hero-eyebrow">
-              A CONSECRATED RELIGIOUS INSTITUTE
-            </p> */}
-
-            <h1>
-              A Life of Prayer,
-              <br />
-              Sacrifice and
-              <br />
-              <span>Reparation</span>
-            </h1>
-
-            <p className="redesigned-hero-description">
-              Through the Immaculate Heart of Mary, we dedicate
-              our lives to love, to make reparation, and to console
-              the Hearts of Jesus and Mary for the glory of God
-              and the salvation of souls.
-            </p>
-
-            {/* BUTTONS */}
-            <div className="redesigned-hero-buttons">
-
-              <a href="#about" className="primary-button">
-                Discover Our Life
-                <ArrowRight size={20} />
-              </a>
-
-              <a href="#charism" className="secondary-button">
-                Our Charism
-              </a>
-
-            </div>
-
-          </div>
-
-        </div>
-
-        {/* QUICK LINKS */}
-        {/* <div className="quick-links redesigned-quick-links">
-
-          <a href="#about" className="glass-card">
-            <div className="card-content">
-              <h3>About Us</h3>
-              <p>
-                Our life, charism and history in
-                the spirit of Fatima.
-              </p>
-            </div>
-
-            <div className="card-arrow">
-              <ArrowRight size={20} />
-            </div>
-          </a>
-
-          <a href="/support" className="glass-card">
-            <div className="card-content">
-              <h3>Support Us</h3>
-              <p>
-                Help us continue our mission
-                of prayer and reparation.
-              </p>
-            </div>
-
-            <div className="card-arrow">
-              <ArrowRight size={20} />
-            </div>
-          </a>
-
-          <a href="/contact" className="glass-card">
-            <div className="card-content">
-              <h3>Contact Us</h3>
-              <p>
-                Connect with our community
-                and vocation.
-              </p>
-            </div>
-
-            <div className="card-arrow">
-              <ArrowRight size={20} />
-            </div>
-          </a>
-
-        </div> */}
-
-      </section>
+      {/* HERO SECTION */}
+<section className="hero-section website-hero">
+  <img
+    src="/images/WEBSITE.png"
+    alt="Immaculate Heart of Mary"
+    className="website-hero-image"
+  />
+</section>
 
       {/* ABOUT SECTIONS 
       <AboutSections />*/}
@@ -158,7 +67,47 @@ export default function Home() {
 
       </section>
       {/* PRAYER */}
-      <section className="life-section" id="prayer">
+
+{/* PRAYER REQUESTS SECTION */}
+
+{/* PRAYER SECTION */}
+{/* PRAYER REQUEST SECTION */}
+<section className="prayer-section" id="prayer">
+
+  {/* LEFT SIDE - CLICKABLE IMAGE */}
+  <div className="prayer-image">
+    <Link href="/contact">
+      <img
+        src="/images/angel12.png"
+        alt="Angel Prayer Requests"
+      />
+    </Link>
+  </div>
+
+  {/* RIGHT SIDE - CONTENT */}
+  <div className="prayer-content">
+
+    <h2>Prayer Requests</h2>
+
+    <p>
+      Prayer is a beautiful way to bring our intentions
+      before God. We warmly invite you to share your
+      prayer requests with our community. Our sisters
+      will remember your intentions in their daily prayers.
+    </p>
+
+    <Link href="/contact" className="prayer-contact-link">
+      Send Your Prayer Request
+      <ArrowRight size={18} />
+    </Link>
+
+  </div>
+
+</section>
+
+
+
+      {/* <section className="life-section" id="prayer">
 
         <div className="life-layout">
 
@@ -247,7 +196,7 @@ export default function Home() {
 
         </div>
 
-      </section>
+      </section> */}
        {/* TWIN HEARTS */}
       <section className="twin-heart-section" id="twin-heart">
 

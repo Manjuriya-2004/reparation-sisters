@@ -318,7 +318,7 @@ img {
   flex-direction: column;
   justify-content: center;
 
-  background-image: url("/images/hero.png");
+  /* background-image: url("/images/hero.png"); */
 
   background-size: cover;
   background-position: center;
@@ -343,6 +343,42 @@ img {
   pointer-events: none;
 }
 
+
+
+/* WEBSITE HERO IMAGE */
+
+.website-hero {
+  width: 100%;
+  height: 750px;
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+  background: #fff;
+}
+
+.website-hero-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .website-hero {
+    height: auto;
+    min-height: 0;
+  }
+
+  .website-hero-image {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+}
 /* HERO LAYOUT */
 
 .hero-container {
@@ -1759,21 +1795,27 @@ img {
 }
 
 .twin-heart-image {
+  width: 100%;
   height: 550px;
 
-  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
+  overflow: hidden;
   border-radius: 35px;
 
-  box-shadow:
-    0 20px 50px rgba(50, 65, 85, 0.12);
+  box-shadow: 0 20px 50px rgba(50, 65, 85, 0.12);
 }
 
 .twin-heart-image img {
   width: 100%;
   height: 100%;
 
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center center;
+
+  display: block;
 }
 
 .twin-heart-content {
@@ -3508,4 +3550,126 @@ img {
     line-height: 1.8;
   }
 
+}
+
+
+
+/* =====================================
+   PRAYER REQUEST SECTION
+===================================== */
+
+.prayer-section {
+  width: 100%;
+  min-height: 650px;
+  padding: 70px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  box-sizing: border-box;
+  background: #ffffff;
+}
+
+/* LEFT IMAGE */
+
+.prayer-image {
+  flex: 1;
+  max-width: 550px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.prayer-image a {
+  display: block;
+  width: 100%;
+  cursor: pointer;
+}
+
+.prayer-image img {
+  width: 100%;
+  max-height: 600px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.prayer-image img:hover {
+  transform: scale(1.02);
+}
+
+/* RIGHT CONTENT */
+
+.prayer-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.prayer-content h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: 600;
+  color: #193653;
+  margin-bottom: 20px;
+}
+
+.prayer-content p {
+  font-size: 17px;
+  line-height: 1.9;
+  color: #596574;
+  margin-bottom: 22px;
+}
+
+.prayer-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #193653;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.prayer-contact-link:hover {
+  color: #bd913e;
+  gap: 15px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .prayer-section {
+    min-height: auto;
+    padding: 40px 20px;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .prayer-image {
+    width: 100%;
+    max-width: 380px;
+  }
+
+  .prayer-image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .prayer-content {
+    width: 100%;
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .prayer-content h2 {
+    font-size: 40px;
+  }
+
+  .prayer-content p {
+    font-size: 25px;
+    line-height: 1.8;
+  }
 }
